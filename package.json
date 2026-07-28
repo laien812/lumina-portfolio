@@ -1,0 +1,28 @@
+{
+  "name": "lumina-portfolio",
+  "private": true,
+  "version": "2.0.0",
+  "type": "module",
+  "description": "摄影师作品集网站 · 支持站内上传作品、公开访问、关于/简历页",
+  "scripts": {
+    "dev": "vite",
+    "server": "node server/index.js",
+    "dev:all": "concurrently -n server,web -c blue,green \"npm:server\" \"npm:dev\"",
+    "build": "vite build",
+    "start": "node server/index.js",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-router-dom": "^6.26.2",
+    "express": "^4.19.2",
+    "multer": "^1.4.5-lite.2",
+    "cors": "^2.8.5"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.1",
+    "vite": "^5.4.8",
+    "concurrently": "^9.0.1"
+  }
+}
